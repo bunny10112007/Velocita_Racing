@@ -1,5 +1,8 @@
 # Velocita Racing - Official Web Platform
 
+<p align="center"><img src="docs/bunnyos-cover.svg" alt="Velocita_Racing project cover" width="100%"/></p>
+
+
 > Reconstructed source repository for **Velocita Racing**, the combustion-class Formula Student (FSAE) racing team of the **Ramaiah Institute of Technology (MSRIT)**, Bengaluru, India.
 > Recovered autonomously via **REA (Reverse Engineer Anything)** full source code and asset recovery pipeline.
 
